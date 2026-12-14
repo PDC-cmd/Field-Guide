@@ -1,0 +1,105 @@
+body {
+  background-color: #007DFE;
+  text-align: center;
+  font-family: "Titan One", sans-serif;
+  font-weight: 500;
+  overflow-x: hidden;
+  color: #FFB901;
+  margin: 0;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.1;
+  margin: 16px 8px;
+}
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 25px;
+  line-height: 1.2;
+}
+
+.deco img {
+  display: block;
+  width: 100%;
+}
+
+.sidebar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 0;
+}
+
+.sidebar {
+  background-color: #AF4A02;
+  border-radius: 10px;
+  padding: 16px;
+  width: 300px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 16px;
+  outline: 2px solid white;
+  align-self: flex-start;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.content img,
+body > img {
+  max-width: 100%;
+  height: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  margin-bottom: 24px;
+  padding: 32px;
+  background-color: #AF4A02;
+  border: 1px solid #35404d;
+  border-radius: 8px;
+  scroll-margin-top: 16px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 8px;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+  }
+
+  section {
+    padding: 20px 16px;
+  }
+}
